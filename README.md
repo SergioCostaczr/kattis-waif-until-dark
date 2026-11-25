@@ -51,9 +51,3 @@ kattis-waif-until-dark/
   5. $\text{brinquedo} \to T$ (capacidade `1`, quando não pertence a nenhuma categoria)
 - **Algoritmo escolhido:** **Ford-Fulkerson com BFS (Edmonds-Karp)** utilizando as classes de referência `FlowEdge`, `FlowNetwork` e `FordFulkerson` de `algs4-java`.
 - **Complexidade prevista:** $O(V \cdot E^2)$ no pior caso geral de Edmonds-Karp e $O(n \cdot (V + E))$ considerando $f^* \le n$; espaço $O(V + E)$.
-
----
-
-## Declaração de uso de IA
-
-Este repositório utilizou assistência de IA generativa (Antigravity) para organização da estrutura do projeto e redação/revisão dos documentos de acompanhamento dos Marcos 1 a 3. Todo o conteúdo foi analisado e validado pela equipe.
