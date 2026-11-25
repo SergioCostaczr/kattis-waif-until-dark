@@ -35,7 +35,8 @@ kattis-waif-until-dark/
 │   └── algs4/           # Classes de referência (FlowEdge, FlowNetwork, FordFulkerson e dependências)
 ├── evidencias/          # Reservado para accepted.png / accepted.pdf (Marco 6)
 └── dados/
-    └── casos-de-teste.txt
+    ├── exemplo-3-criancas-5-brinquedos.md
+    └── grafo-exemplo.png
 ```
 
 ---
