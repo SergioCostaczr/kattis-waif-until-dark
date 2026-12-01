@@ -48,7 +48,8 @@ kattis-waif-until-dark/
     ├── exemplo-2-desemparelhamento-categoria.in
     ├── grafo-exemplo.png
     ├── grafo-residual-desemparelhamento-brinquedo.png
-    └── grafo-residual-desemparelhamento-categoria.png
+    ├── grafo-residual-desemparelhamento-categoria.png
+    └── rastreamento-manual-desemparelhamento-categoria.jpeg
 ```
 
 ---
