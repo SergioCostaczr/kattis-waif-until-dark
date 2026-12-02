@@ -51,6 +51,7 @@ public class Main {
         FlowNetwork network = new FlowNetwork(totalVertices);
 
         // 1. Fonte -> Crianças (capacidade 1) e Crianças -> Brinquedos desejados (capacidade 1)
+
         for (int child = 1; child <= n; child++) {
             network.addEdge(new FlowEdge(source, child, 1.0));
             int k = sc.nextInt();
